@@ -1,0 +1,174 @@
+{
+  "is_yuku": {
+    "n": 50,
+    "ort_kelime": 10.2,
+    "min": 7,
+    "maks": 17,
+    "ayirt_edici": [
+      [
+        "istiyor",
+        6,
+        0
+      ],
+      [
+        "iki",
+        6,
+        4
+      ],
+      [
+        "diyor",
+        4,
+        3
+      ],
+      [
+        "son",
+        4,
+        3
+      ]
+    ]
+  },
+  "is_birligi": {
+    "n": 50,
+    "ort_kelime": 9.0,
+    "min": 5,
+    "maks": 14,
+    "ayirt_edici": [
+      [
+        "yardım",
+        6,
+        1
+      ],
+      [
+        "kendi",
+        9,
+        5
+      ],
+      [
+        "ortak",
+        7,
+        5
+      ],
+      [
+        "işi",
+        5,
+        5
+      ]
+    ]
+  },
+  "iletisim": {
+    "n": 50,
+    "ort_kelime": 7.4,
+    "min": 3,
+    "maks": 12,
+    "ayirt_edici": [
+      [
+        "kullanıyor",
+        4,
+        1
+      ],
+      [
+        "dedi",
+        6,
+        2
+      ],
+      [
+        "önünde",
+        6,
+        3
+      ],
+      [
+        "diye",
+        5,
+        7
+      ]
+    ]
+  },
+  "dislama": {
+    "n": 50,
+    "ort_kelime": 8.3,
+    "min": 5,
+    "maks": 12,
+    "ayirt_edici": [
+      [
+        "benim",
+        7,
+        1
+      ],
+      [
+        "beni",
+        6,
+        1
+      ],
+      [
+        "bana",
+        4,
+        1
+      ],
+      [
+        "hiçbir",
+        7,
+        6
+      ]
+    ]
+  },
+  "mobbing": {
+    "n": 50,
+    "ort_kelime": 11.3,
+    "min": 7,
+    "maks": 16,
+    "ayirt_edici": [
+      [
+        "çalışanın",
+        10,
+        0
+      ],
+      [
+        "çalışana",
+        8,
+        0
+      ],
+      [
+        "çalışanı",
+        6,
+        0
+      ],
+      [
+        "kişinin",
+        4,
+        0
+      ]
+    ]
+  },
+  "olumlu": {
+    "n": 50,
+    "ort_kelime": 8.3,
+    "min": 5,
+    "maks": 14,
+    "ayirt_edici": [
+      [
+        "zor",
+        5,
+        0
+      ],
+      [
+        "herkesin",
+        6,
+        8
+      ],
+      [
+        "için",
+        5,
+        8
+      ],
+      [
+        "veriyor",
+        5,
+        9
+      ]
+    ]
+  },
+  "toplam": {
+    "n": 300,
+    "ort_kelime": 9.1
+  }
+}
