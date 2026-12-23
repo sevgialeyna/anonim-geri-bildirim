@@ -1,0 +1,30 @@
+[
+  {
+    "W": 1,
+    "etiket": "dogru_etiket",
+    "gercek_yakalanan": 0.6923,
+    "tek_kisi_rapora_giren": 0.0044,
+    "yanlis_baslik_rapor_basina": 0.025
+  },
+  {
+    "W": 1,
+    "etiket": "model",
+    "gercek_yakalanan": 0.3722,
+    "tek_kisi_rapora_giren": 0.0042,
+    "yanlis_baslik_rapor_basina": 0.238
+  },
+  {
+    "W": 3,
+    "etiket": "dogru_etiket",
+    "gercek_yakalanan": 0.9732,
+    "tek_kisi_rapora_giren": 0.0288,
+    "yanlis_baslik_rapor_basina": 0.506
+  },
+  {
+    "W": 3,
+    "etiket": "model",
+    "gercek_yakalanan": 0.8491,
+    "tek_kisi_rapora_giren": 0.033,
+    "yanlis_baslik_rapor_basina": 3.334
+  }
+]
